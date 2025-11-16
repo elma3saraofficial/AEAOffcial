@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Sign In - إدارة المعصرة التعليمية</title>
+<link rel="stylesheet" href="style_sign.css">
+</head>
+<body>
+<main class="container">
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <form class="card" id="signinForm" autocomplete="on" novalidate>
+    <h1 class="title">Sign In</h1>
+
+    <label for="name1">Name one</label>
+    <input id="name1" name="name1" type="text" placeholder="ادخل الاسم الأول" required>
+
+    <label for="name2">Name two</label>
+    <input id="name2" name="name2" type="text" placeholder="ادخل الاسم الثاني">
+
+    <label for="name3">Name three</label>
+    <input id="name3" name="name3" type="text" placeholder="ادخل الاسم الثالث">
+
+    <label for="name4">Name four</label>
+    <input id="name4" name="name4" type="text" placeholder="ادخل الاسم الرابع">
+
+    <label for="password">Enter Password</label>
+    <input id="password" name="password" type="password" minlength="6" placeholder="كلمة المرور" required>
+
+    <label for="password2">Verified Password</label>
+    <input id="password2" name="password2" type="password" minlength="6" placeholder="أعد إدخال كلمة المرور" required>
+    <p id="pwMessage" class="helper"></p>
+
+    <label for="email">Enter your Email</label>
+    <input id="email" name="email" type="email" placeholder="name@example.com" required>
+
+    <label for="phone">Enter your phone</label>
+    <input id="phone" name="phone" type="tel" pattern="[\d+\- ]{6,15}" placeholder="0123-456-789" required>
+
+    <label for="serial">Your Serial number</label>
+    <input id="serial" name="serial" type="text" placeholder="الرقم التسلسلي" required>
+
+    <fieldset class="radios">
+        <legend>التحصيل الدراسي (اختر):</legend>
+        <label><input type="radio" name="level" value="ابتدائي" required> لإبتدائي</label>
+        <label><input type="radio" name="level" value="إعدادي"> الإعدادي</label>
+        <label><input type="radio" name="level" value="ثانوي"> الثانوي</label>
+    </fieldset>
+
+    <label for="school">Choose School (مدرستك)</label>
+    <select id="school" name="school" required>
+        <option value="" disabled selected>مدارس الإبتدائي</option>
+        <option>مدرسة النصر</option>
+        <option>مدرسة الزهراء</option>
+        <option>مدرسة الخلفاء</option>
+        <option>أخرى</option>
+        <option value="" disabled selected>مدارس الإعدادي</option>
+        <option>مدرسة الزهراء ع بنين</option>
+        <option>مدرسة عمر بن الخطاب ع بنات</option>
+        <option>مدرسة الخلفاء ع بنين</option>
+        <option>أخرى</option>
+        <option value="" disabled selected>مدارس الثانوي</option>
+        <option>مدرسة الزهراء حلوان ث بنين</option>
+        <option>مدرسة الزهراء حلوان ث بنات</option>
+        <option>مدرسة اجيال ث بنين</option>
+        <option>أخرى</option>
+    </select>
+
+    <div class="actions">
+        <button type="reset" class="btn btn-ghost">إعادة</button>
+        <a href="index.html" class="back-btn">سجل الدخول</a>
+    </div>
+    </form>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

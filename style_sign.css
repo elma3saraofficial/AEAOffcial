@@ -1,0 +1,117 @@
+:root{
+--bg:hsl(0, 88%, 10%);
+--card:#ffffff;
+--accent:hsl(0, 88%, 10%);
+--muted:hsl(0, 88%, 10%);
+--danger:#d9534f;
+--radius:12px;
+font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+margin:0;
+background:linear-gradient(180deg,var(--bg),#eef4fb);
+display:flex;
+align-items:center;
+justify-content:center;
+padding:24px;
+color:#111827;
+}
+
+/* Container */
+.container{width:100%;max-width:820px;
+}
+
+/* Card / form */
+.card{
+background:var(--card);
+border-radius:var(--radius);
+padding:28px;
+box-shadow:0 8px 24px rgba(15,23,42,0.08);
+direction:rtl;
+}
+
+/* Title */
+.title{margin:0 0 18px 0;font-size:1.6rem;text-align:center;color:var(--accent);
+}
+
+/* Labels & inputs */
+label{display:block;margin:14px 0 6px;font-weight:600;color:var(--muted);font-size:0.95rem;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="tel"],
+select{
+width:100%;
+padding:10px 12px;
+border-radius:10px;
+border:1px solid #e6e9ee;
+font-size:1rem;
+outline:none;
+transition:box-shadow .15s, border-color .15s;
+}
+
+input:focus, select:focus{
+border-color:var(--accent);
+box-shadow:0 4px 18px rgba(11,94,215,0.12);
+}
+
+/* radios */
+.radios{
+margin-top:12px;
+padding:12px;
+border-radius:8px;
+background:#fbfdff;
+border:1px solid #eef2f7;
+}
+.radios label{
+display:inline-flex;
+align-items:center;
+gap:8px;
+margin-left:8px;
+font-weight:500;
+}
+
+/* helper text */
+.helper{
+margin:6px 0 0;
+font-size:0.9rem;
+color:var(--muted);
+}
+
+/* actions */
+.actions{display:flex;gap:12px;margin-top:18px;justify-content:center;align-items:center;
+}
+
+.btn{padding:10px 18px;border-radius:10px;border:0;cursor:pointer;background:var(--accent);color:white;font-weight:700;font-size:1rem;box-shadow:0 6px 18px rgba(11,94,215,0.12);
+}
+
+.btn-ghost{
+background:transparent;
+border:1px solid #e6e9ee;
+color:var(--muted);
+box-shadow:none;
+}
+
+.back-btn {
+display: inline-block;
+padding: 10px 18px;
+background: hsl(0, 88%, 10%);
+color: white;
+text-decoration: none;
+border-radius: 10px;
+font-weight: 600;
+}
+.back-btn:hover {
+background: hsl(0, 88%, 10%);
+}
+
+
+/* responsive */
+@media (min-width:900px){
+.card{padding:36px}
+}
